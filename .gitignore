@@ -1,0 +1,33 @@
+# Gradle
+.claude
+.gradle
+build
+gradlew
+gradle
+scripts
+gradlew.bat
+settings.gradle
+!gradle/wrapper/gradle-wrapper.jar
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# Generated screenshots from failed test runs
+src/test/resources/screenshots/*
+!src/test/resources/screenshots/.gitkeep
+
+# TestNG output
+test-output/
+
+# Allure
+allure-results/
+allure-report/
+.allure/
+
+# OS files
+.DS_Store
+Thumbs.db

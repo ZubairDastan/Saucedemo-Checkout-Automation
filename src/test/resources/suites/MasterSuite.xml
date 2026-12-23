@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="SauceDemo Checkout Test Suite" parallel="classes" thread-count="3">
+
+    <listeners>
+        <!-- Attaches RetryAnalyzer to every @Test so transient flakes auto-retry once -->
+        <listener class-name="listeners.RetryTransformer"/>
+        <!-- Generates Allure results during the run (./gradlew allureReport / allureServe) -->
+        <listener class-name="io.qameta.allure.testng.AllureTestNg"/>
+    </listeners>
+
+    <test name="Login Test">
+        <classes>
+            <class name="testrunner.LoginTestRunner"/>
+        </classes>
+    </test>
+
+    <test name="Login Validation Test">
+        <classes>
+            <class name="testrunner.LoginValidationTestRunner"/>
+        </classes>
+    </test>
+
+    <test name="Checkout Test">
+        <classes>
+            <class name="testrunner.CheckoutTestRunner"/>
+        </classes>
+    </test>
+
+    <test name="Checkout Validation Test">
+        <classes>
+            <class name="testrunner.CheckoutValidationTestRunner"/>
+        </classes>
+    </test>
+
+</suite>
