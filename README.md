@@ -93,7 +93,7 @@ README.md
 
 ```bash
 ./gradlew clean test          # macOS / Linux
-gradlew.bat clean test        # Windows
+./gradlew.bat clean test        # Windows
 ```
 
 The HTML report is generated at **`build/reports/tests/test/index.html`**.
