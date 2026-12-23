@@ -2,10 +2,8 @@
 .claude
 .gradle
 build
-gradlew
 gradle
 scripts
-gradlew.bat
 settings.gradle
 !gradle/wrapper/gradle-wrapper.jar
 
